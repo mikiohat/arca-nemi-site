@@ -21,6 +21,8 @@ Preserve the static architecture unless Mikky explicitly decides otherwise.
 
 Do not introduce a server runtime, authentication, database, or other backend infrastructure merely for implementation convenience.
 
+Before starting site work, read `TODO.md` for pending tasks.
+
 ## Commands
 
 Use the repository's existing npm scripts:
